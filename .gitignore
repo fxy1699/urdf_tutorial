@@ -1,0 +1,49 @@
+# ROS2项目构建产物
+build/
+install/
+log/
+
+# Colcon构建相关
+build_*/
+install_*/
+log_*/
+
+# CMake相关文件
+CMakeCache.txt
+CMakeFiles/
+
+# 编译器和IDE相关
+*.sdf~
+*.sdf.backup
+*.sdf.old
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Gazebo相关文件
+*.log
+*.pcd
+*.png
+*.jpg
+*.dae
+*.stl
+
+# 可执行文件
+*.exe
+*.out
+
+# 临时文件和备份
+*.tmp
+*.bak
+*.backup
+
+# 环境变量文件
+.env
+.env.local
+
+# VS Code配置文件
+.vscode/
+
+# ROS相关
+rosdeps/
